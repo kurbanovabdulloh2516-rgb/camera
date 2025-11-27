@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контакты</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-box">
+    <a class="logo" href="index.html">Security Pro</a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="cameras.html">Камеры</a>
+      <a href="alarm.html">Сигнализация</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+    <button class="menu-btn">☰</button>
+  </div>
+</header>
+
+<main class="container page">
+  <h1>Подать заявку</h1>
+
+  <form class="form" action="mailto:+996706108859" method="post" enctype="text/plain">
+    <label>Имя
+      <input type="text" name="name" required>
+    </label>
+
+    <label>Фамилия
+      <input type="text" name="surname" required>
+    </label>
+
+    <label>Телефон
+      <input type="text" name="phone" required>
+    </label>
+
+    <label>Выберите работу
+      <select name="job" required>
+        <option>Установка камер</option>
+        <option>Установка сигнализации</option>
+        <option>Монтаж датчиков</option>
+        <option>Прокладка кабеля</option>
+      </select>
+    </label>
+
+    <button class="btn" type="submit">Отправить</button>
+  </form>
+
+</main>
+
+<footer class="footer">
+  <div class="container">© Security Pro, 2025</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
